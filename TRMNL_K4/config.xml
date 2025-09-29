@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <extension>
 	<information>
-		<name>TRMNL</name>
-		<version>1.0</version>
-		<author>Marcus Schappi</author>
-		<id>TRMNL</id>
+		<name>TRMNL K4</name>
+		<version>0.0.1</version>
+		<author>fightforlife</author>
+		<id>TRMNL_K4</id>
 	</information>
 	<menus>
 		<menu type="json" dynamic="true">menu.json</menu>

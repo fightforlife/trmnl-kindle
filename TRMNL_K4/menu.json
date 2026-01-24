@@ -13,16 +13,6 @@
           "name": "Start TRMNL Laravel (DEBUG)",
           "priority": 101,
           "action": "export DEBUG_MODE=true && ./TRMNL.sh"
-        },
-        {
-          "name": "Update TRMNL from Github",
-          "priority": 102,
-          "action": "export DEBUG_MODE=false && ./update.sh"
-        },        
-        {
-          "name": "Update TRMNL from Github (DEBUG)",
-          "priority": 103,
-          "action": "export DEBUG_MODE=true && ./update.sh"
         }
       ]
     }

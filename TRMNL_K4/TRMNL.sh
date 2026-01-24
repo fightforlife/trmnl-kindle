@@ -115,7 +115,7 @@ main_loop() {
     IMAGE_PATH="$TMP_DIR/$FILENAME"
     
     ./xh -o "$IMAGE_PATH" get "$IMAGE_URL" \
-      "User-Agent:trmnl-kindle4/$FIRMWARE_VERSION") \
+      "User-Agent:trmnl-kindle4/$FIRMWARE_VERSION" \
       "ID:$DEVICE_MAC" \
       "Access-Token:$API_KEY" || {
       eips_debug "Download failed, retrying in ${DOWNLOAD_RETRY_DELAY}s..."

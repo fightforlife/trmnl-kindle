@@ -1,0 +1,14 @@
+# --- Manual --- #
+BASE_URL="https://trmnl.example.com"
+
+# --- Automatically, do no edit--- #
+FIRMWARE_VERSION="0.0.2"
+DEVICE_MAC=""
+API_KEY=""
+FRIENDLY_ID=""
+REFRESH_RATE=60
+
+
+# Set to true to enable debug messages, false to disable
+# set before running the command export DEBUG_MODE=true && ./TRMNL.sh
+#DEBUG_MODE=true  

@@ -1,9 +1,0 @@
-# ----------------------------- USER SETTINGS -------------------------------- #
-#ServerURL
-BASE_URL="https://google.de"
-#access-token Header, static
-API_KEY="1234ASD"
-
-# Set to true to enable debug messages, false to disable
-# set before running the command export DEBUG_MODE=true && ./TRMNL.sh
-#DEBUG_MODE=true  

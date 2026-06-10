@@ -1,6 +1,25 @@
 #!/bin/sh
 set -e
 
+cleanup() {
+  set +e
+  if command -v eips_debug >/dev/null 2>&1; then
+    eips_debug "Cleanup: putting device to sleep..."
+  else
+    printf '%s\n' "Cleanup: putting device to sleep..." >/dev/stderr 2>/dev/null || true
+  fi
+
+  if [ -n "${REFRESH_RATE:-}" ] && command -v go_to_sleep >/dev/null 2>&1; then
+    go_to_sleep || true
+  else
+  echo "" > /sys/class/rtc/rtc1/wakealarm
+  echo "+300" > /sys/class/rtc/rtc1/wakealarm
+  echo mem > /sys/power/state
+  fi
+}
+
+trap cleanup EXIT
+
 source ./utils.sh
 source ./config.sh
 
